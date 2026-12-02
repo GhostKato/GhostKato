@@ -1,6 +1,6 @@
-### Hi there 👋, My name is Maksym
+### Hi there 👋, I am Full-Stack & Front-End Developer
 
-#### I am Full-Stack Developer
+#### I build fast, responsive, and reliable web applications — from clean pixel-accurate interfaces in Next.js, React, Vue.js & Nuxt.js to real-time Node.js backends.
 
 # 💻 Tech Stack:
 
