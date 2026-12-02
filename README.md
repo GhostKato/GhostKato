@@ -1,6 +1,6 @@
 ### Hi there 👋, My name is Maksym
 
-#### I am a Full-stack devolper
+#### I am Full-Stack Developer
 
 # 💻 Tech Stack:
 
