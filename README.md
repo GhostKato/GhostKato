@@ -1,4 +1,4 @@
-### Hi there 👋, I am Full-Stack & Front-End Developer
+### Hi there 👋, I am a Full-Stack & Front-End Developer
 
 #### I build fast, responsive, and reliable web applications — from clean pixel-accurate interfaces in Next.js, React, Vue.js & Nuxt.js to real-time Node.js backends.
 
